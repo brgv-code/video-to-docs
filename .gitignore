@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.log
+.env
+.DS_Store
+*.mp4
+*.mov
+*.avi
+*.webm
+frames/
+temp/
+coverage/
+.nyc_output/

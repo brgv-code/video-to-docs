@@ -1,0 +1,14 @@
+src/
+tsconfig.json
+.env
+.env.example
+*.log
+examples/
+.git/
+.github/
+node_modules/
+coverage/
+.nyc_output/
+*.mp4
+*.mov
+*.avi
